@@ -1,48 +1,13 @@
 {
-  "generated_at": "2026-12-19T23:09:14.071404+00:00",
+  "generated_at": "2026-12-20T01:58:31.089337+00:00",
   "source": "public GitHub contribution calendar",
   "total_contributions": 263,
   "active_days": 79,
-  "calendar_days": 371,
-  "from": "2025-12-14",
-  "to": "2026-12-19",
+  "calendar_days": 365,
+  "from": "2025-12-21",
+  "to": "2026-12-20",
   "warnings": [],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1860,6 +1825,11 @@
     },
     {
       "date": "2026-12-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-20",
       "count": 0,
       "level": 0
     }
